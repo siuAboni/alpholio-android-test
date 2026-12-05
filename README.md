@@ -6,7 +6,7 @@ Cette version est réservée aux essais : elle utilise un environnement de recet
 
 ## Installer l’application
 
-1. Sur votre téléphone Android, ouvrez la [dernière version de test](https://github.com/siuAboni/alpholio-android-test/releases/latest).
+1. Sur votre téléphone Android, ouvrez la [page des versions de test](https://github.com/siuAboni/alpholio-android-test/releases) et sélectionnez la plus récente.
 2. Dans **Assets**, téléchargez le fichier `alpholio-test-android.apk`.
 3. Ouvrez le fichier téléchargé et suivez les indications d’Android. Si le téléphone le demande, autorisez temporairement l’installation depuis le navigateur ou le gestionnaire de fichiers utilisé, puis revenez au fichier pour terminer l’installation. Vous pouvez retirer cette autorisation après l’installation.
 4. Ouvrez **Alpholio** et créez votre compte de test ou connectez-vous.
