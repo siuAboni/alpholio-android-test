@@ -11,6 +11,8 @@ Cette version est réservée aux essais : elle utilise un environnement de recet
 3. Ouvrez le fichier téléchargé et suivez les indications d’Android. Si le téléphone le demande, autorisez temporairement l’installation depuis le navigateur ou le gestionnaire de fichiers utilisé, puis revenez au fichier pour terminer l’installation. Vous pouvez retirer cette autorisation après l’installation.
 4. Ouvrez **Alpholio** et créez votre compte de test ou connectez-vous.
 
+Pour mettre à jour une version de test déjà installée, téléchargez le nouvel APK depuis la dernière version, ouvrez-le et choisissez **Mettre à jour**. Gardez l’application installée pour conserver ses données locales ; reconnectez-vous si nécessaire.
+
 Ce fichier est distribué directement, en dehors du Google Play Store. Téléchargez-le uniquement depuis cette page officielle de test. Si Android refuse l’installation ou signale un risque, arrêtez-vous et contactez la personne qui organise le test.
 
 ## Tester les confirmations du courtier
@@ -24,8 +26,4 @@ Ne communiquez jamais vos mots de passe, codes de connexion ou jetons. Avant de 
 
 ## Vérifier le fichier téléchargé
 
-Pour cette version, la somme SHA-256 du fichier APK est :
-
-`47548c0a028489eaa30dc8421917c0186c34434a8f13331e015182e5445d1686`
-
-Une somme différente signifie que le fichier ne correspond pas à celui préparé pour ce test.
+À partir de la version 0.1.1, la somme SHA-256 du fichier APK est indiquée dans le fichier `SHA256SUMS.txt` joint à la version. Comparez-la à la somme du fichier téléchargé pour vérifier que les deux correspondent.
